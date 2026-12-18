@@ -1,0 +1,38 @@
+{
+  "total_frames": 8080,
+  "splits": {
+    "train": {
+      "videos": [
+        "video01",
+        "video09",
+        "video12",
+        "video24",
+        "video25",
+        "video26",
+        "video27",
+        "video35",
+        "video37",
+        "video43",
+        "video55"
+      ],
+      "num_frames": 5840
+    },
+    "val": {
+      "videos": [
+        "video18",
+        "video28",
+        "video48"
+      ],
+      "num_frames": 960
+    },
+    "test": {
+      "videos": [
+        "video17",
+        "video20",
+        "video52"
+      ],
+      "num_frames": 1280
+    }
+  },
+  "zero_leakage_verified": true
+}

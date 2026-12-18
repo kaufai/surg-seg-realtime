@@ -1,0 +1,6 @@
+runtime,input_size,frames_timed,model_latency_ms,model_p95_ms,model_fps,e2e_latency_ms,e2e_fps,peak_vram_gb
+PyTorch (FP32),384x640,320,20.71,26.46,48.3,29.15,34.3,0.55
+PyTorch AMP (FP16),384x640,320,17.45,23.73,57.3,26.0,38.5,0.45
+ONNX CUDA (FP32),384x640,320,18.01,20.16,55.5,39.88,25.1,0.52
+ONNX CUDA (FP16),384x640,320,14.08,17.4,71.0,36.52,27.4,0.26
+ONNX CUDA (FP16 Fused),384x640,320,11.85,14.36,84.4,15.53,64.4,0.51

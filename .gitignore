@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+checkpoints/
+*.onnx
+*.engine
+*.pt
+*.pth
+results/test_*_input.mp4
+results/aug_samples/
+.DS_Store

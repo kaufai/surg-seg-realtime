@@ -1,0 +1,12 @@
+{
+  "onnx_fp32_size_mb": 99.48,
+  "onnx_fp16_size_mb": 49.78,
+  "onnx_fp16_fused_size_mb": 49.76,
+  "fp32_max_abs_diff": 6.4849853515625e-05,
+  "fp32_mean_abs_diff": 2.010807372698764e-06,
+  "fp32_argmax_agreement_pct": 100.0,
+  "fp16_max_abs_diff": 0.10147666931152344,
+  "fp16_mean_abs_diff": 0.002932269941084087,
+  "fp16_argmax_agreement_pct": 99.9812,
+  "fp16_fused_argmax_agreement_pct": 99.9792
+}

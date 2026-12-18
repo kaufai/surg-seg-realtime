@@ -1,0 +1,78 @@
+[
+  {
+    "video_id": "video17",
+    "clip_id": "video17_01963",
+    "frame_name": "frame_2003_endo.png",
+    "fg_mDice_pct": 50.89,
+    "boundary_f1_pct": 67.38,
+    "per_class_dice_pct": {
+      "Abdominal Wall": 92.65,
+      "Liver": 89.64,
+      "Gastrointestinal Tract": 0.0,
+      "Fat": 72.14,
+      "Gallbladder": 0.0
+    }
+  },
+  {
+    "video_id": "video17",
+    "clip_id": "video17_01563",
+    "frame_name": "frame_1632_endo.png",
+    "fg_mDice_pct": 53.47,
+    "boundary_f1_pct": 71.2,
+    "per_class_dice_pct": {
+      "Abdominal Wall": 66.04,
+      "Liver": 10.38,
+      "Gastrointestinal Tract": 90.02,
+      "Fat": 58.55,
+      "Grasper": 19.57,
+      "Gallbladder": 76.26
+    }
+  },
+  {
+    "video_id": "video17",
+    "clip_id": "video17_01643",
+    "frame_name": "frame_1643_endo.png",
+    "fg_mDice_pct": 56.78,
+    "boundary_f1_pct": 72.84,
+    "per_class_dice_pct": {
+      "Abdominal Wall": 69.97,
+      "Liver": 78.77,
+      "Gastrointestinal Tract": 91.21,
+      "Fat": 59.13,
+      "Grasper": 0.0,
+      "Cystic Duct": 0.0,
+      "Gallbladder": 98.36
+    }
+  },
+  {
+    "video_id": "video52",
+    "clip_id": "video52_02746",
+    "frame_name": "frame_2761_endo.png",
+    "fg_mDice_pct": 64.4,
+    "boundary_f1_pct": 89.85,
+    "per_class_dice_pct": {
+      "Abdominal Wall": 92.71,
+      "Liver": 95.7,
+      "Fat": 96.6,
+      "Grasper": 34.43,
+      "L-hook Electrocautery": 0.41,
+      "Gallbladder": 66.55
+    }
+  },
+  {
+    "video_id": "video20",
+    "clip_id": "video20_03260",
+    "frame_name": "frame_3330_endo.png",
+    "fg_mDice_pct": 67.59,
+    "boundary_f1_pct": 72.95,
+    "per_class_dice_pct": {
+      "Abdominal Wall": 94.92,
+      "Liver": 94.37,
+      "Gastrointestinal Tract": 0.0,
+      "Fat": 86.6,
+      "Grasper": 86.78,
+      "L-hook Electrocautery": 25.22,
+      "Gallbladder": 85.24
+    }
+  }
+]

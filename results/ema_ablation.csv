@@ -1,0 +1,5 @@
+alpha,mode,seq_mDice_pct,seq_inst_dice_pct,pixel_flip_rate_pct,tool_flicker_rate_pct,consec_agreement_pct
+1.0,Raw (No EMA),89.03,72.03,2.462,20.612,97.54
+0.8,EMA (alpha=0.8),89.05,72.04,2.326,20.042,97.67
+0.6,EMA (alpha=0.6),88.92,71.7,2.144,19.191,97.86
+0.4,EMA (alpha=0.4),87.43,67.82,1.868,18.116,98.13

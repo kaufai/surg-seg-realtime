@@ -1,0 +1,4 @@
+run_name,loss,arch,encoder,epochs,seed,mIoU_pct,mDice_pct,fg_mDice_pct,instrument_dice_pct,boundary_f1_pct,grasper_dice_pct,lhook_dice_pct,cystic_duct_dice_pct,gi_tract_dice_pct,gallbladder_dice_pct,val_mDice_pct,val_boundary_f1_pct,instrument_bf1_pct
+unetplusplus_resnet34_ce,ce,unetplusplus,resnet34,10,42,68.78,76.52,73.7,69.79,84.36,81.82,57.77,0.0,80.22,93.05,85.66,74.45,81.67
+unetplusplus_resnet34_dice_focal,dice_focal,unetplusplus,resnet34,10,42,67.13,75.46,72.52,70.84,82.24,83.34,58.35,0.0,74.49,92.4,87.31,74.65,80.79
+unetplusplus_resnet34_dice_focal_boundary,dice_focal_boundary,unetplusplus,resnet34,10,42,69.92,77.59,74.9,78.64,82.13,86.28,71.0,0.0,72.73,92.33,88.97,75.16,81.46

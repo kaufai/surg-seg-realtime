@@ -1,0 +1,14 @@
+class_id,class_name,iou_pct,dice_pct,gt_pixels
+0,Black Background,98.24,99.11,77583732
+1,Abdominal Wall,89.38,94.39,104113164
+2,Liver,85.4,92.13,45778258
+3,Gastrointestinal Tract,66.97,80.22,2085055
+4,Fat,82.15,90.2,50357157
+5,Grasper,69.23,81.82,7822675
+6,Connective Tissue,,,0
+7,Blood,,,0
+8,Cystic Duct,0.0,0.0,40119
+9,L-hook Electrocautery,40.62,57.77,4135583
+10,Gallbladder,87.0,93.05,22657057
+11,Hepatic Vein,,,0
+12,Liver Ligament,,,0
